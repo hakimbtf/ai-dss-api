@@ -1,3 +1,13 @@
+---
+title: AI-DSS MLOps Production Microservice API
+emoji: ⚙️
+colorFrom: blue
+colorTo: green
+sdk: docker
+app_port: 8000
+pinned: false
+---
+
 # AI-DSS & MLOps Production Microservice API 🚀
 
 Production-grade **FastAPI MLOps Microservice** serving serialized Machine Learning inference models (`AI-DSS` Primary Aluminium GHG Emissions forecasting, `HPS` Financial Fraud Anomaly Detection, and `GSK` Continuous Improvement Agent retraining triggers).
@@ -44,7 +54,7 @@ pytest test_main.py -v
 
 ---
 
-## 🐳 Docker Deployment
+## 🐳 Docker & Cloud Deployment
 
 ```bash
 # Build Docker image
